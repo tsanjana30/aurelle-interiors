@@ -1,0 +1,547 @@
+/* GOOGLE FONTS USED:
+   - Playfair Display
+   - Poppins
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f5f2;
+    color:#1f1f1f;
+    overflow-x:hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 80px;
+
+    position:fixed;
+    top:0;
+
+    background:rgba(255,255,255,0.85);
+
+    backdrop-filter:blur(10px);
+
+    z-index:1000;
+}
+
+.logo{
+    font-family:'Playfair Display',serif;
+    font-size:34px;
+    letter-spacing:3px;
+    color:#1f1f1f;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#1f1f1f;
+    font-size:16px;
+    transition:0.3s ease;
+}
+
+.nav-links a:hover{
+    color:#c8a97e;
+}
+
+
+/* HERO SECTION */
+
+.hero{
+    width:100%;
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),
+    url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1170&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero-content h2{
+    font-family:'Playfair Display',serif;
+    font-size:75px;
+    color:white;
+    margin-bottom:25px;
+    line-height:1.2;
+}
+
+.hero-content p{
+    color:white;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.hero-content button{
+    padding:16px 40px;
+
+    border:none;
+
+    background:#c8a97e;
+
+    color:white;
+
+    font-size:16px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+.hero-content button:hover{
+    transform:scale(1.05);
+    background:#b89367;
+}
+
+
+/* SECTION TITLE */
+
+.section-title{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:50px;
+    margin-bottom:60px;
+}
+
+
+/* FEATURED SECTION */
+
+.featured{
+    padding:100px 80px;
+}
+
+.cards{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:40px;
+}
+
+.card{
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
+
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:30px;
+}
+
+.card-content h3{
+    font-family:'Playfair Display',serif;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.card-content p{
+    color:#666;
+    line-height:1.7;
+}
+
+
+/* WHY US SECTION */
+
+.why-us{
+    padding:120px 80px;
+
+    background:white;
+
+    text-align:center;
+}
+
+.why-text{
+    max-width:800px;
+    margin:auto;
+}
+
+.why-text h2{
+    font-family:'Playfair Display',serif;
+    font-size:50px;
+    margin-bottom:30px;
+}
+
+.why-text p{
+    font-size:18px;
+    line-height:2;
+    color:#555;
+}
+
+
+/* FOOTER */
+
+footer{
+    background:#1f1f1f;
+
+    color:white;
+
+    text-align:center;
+
+    padding:60px 20px;
+}
+
+footer h2{
+    font-family:'Playfair Display',serif;
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#ccc;
+    margin-bottom:10px;
+}
+
+.footer-copy{
+    margin-top:20px;
+    font-size:14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    .nav-links{
+        gap:20px;
+    }
+
+    .hero-content h2{
+        font-size:45px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .featured,
+    .why-us{
+        padding:80px 20px;
+    }
+
+    .section-title{
+        font-size:38px;
+    }
+
+    .why-text h2{
+        font-size:38px;
+    }
+
+}/* PROJECTS PAGE */
+
+.projects-hero{
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1170&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+.projects-content h2{
+    font-family:'Playfair Display',serif;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.projects-content p{
+    font-size:18px;
+    max-width:700px;
+    line-height:1.8;
+}
+
+.projects-section{
+    padding:100px 80px;
+}
+
+
+/* ABOUT PAGE */
+
+.about-hero{
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1170&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+.about-content h2{
+    font-family:'Playfair Display',serif;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    font-size:18px;
+    max-width:700px;
+    line-height:1.8;
+}
+
+.about-section{
+    padding:100px 80px;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text h2{
+    font-family:'Playfair Display',serif;
+    font-size:50px;
+    margin-bottom:25px;
+}
+
+.about-text p{
+    line-height:2;
+    margin-bottom:20px;
+    color:#555;
+}
+
+
+/* STATS */
+
+.stats-section{
+    background:white;
+
+    padding:80px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(200px,1fr));
+
+    gap:30px;
+
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:55px;
+    color:#c8a97e;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    color:#555;
+}
+
+
+/* CONTACT PAGE */
+
+.contact-hero{
+    height:70vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1170&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+.contact-content h2{
+    font-family:'Playfair Display',serif;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.contact-content p{
+    font-size:18px;
+    max-width:700px;
+    line-height:1.8;
+}
+
+.contact-section{
+    padding:100px 20px;
+}
+
+.contact-container{
+    max-width:700px;
+    margin:auto;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+input,
+textarea{
+    padding:18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    background:white;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.05);
+}
+
+textarea{
+    height:180px;
+    resize:none;
+}
+
+form button{
+    padding:18px;
+
+    border:none;
+
+    background:#c8a97e;
+
+    color:white;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+form button:hover{
+    background:#b89367;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .projects-content h2,
+    .about-content h2,
+    .contact-content h2{
+        font-size:40px;
+    }
+
+    .about-container{
+        grid-template-columns:1fr;
+    }
+
+    .projects-section,
+    .about-section{
+        padding:80px 20px;
+    }
+
+    .stats-section{
+        padding:50px 20px;
+    }
+
+}
+#success-message{
+
+    display:none;
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#c8a97e;
+
+    font-size:18px;
+
+    font-weight:500;
+}
